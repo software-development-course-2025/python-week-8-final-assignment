@@ -3,7 +3,7 @@
 ### Author
 - **Name:** Augusto Mate
 - **Email:** mate.augusto.mz@gmail.com
-- **GitHub:** https://github.com/Augusto047
+- **GitHub:** https://github.com/augusto-mate
 
 ---
 
